@@ -1,0 +1,145 @@
+.WidgetLg {
+    flex: 2;
+    padding: 20px;
+    background-color: rgb(248, 248, 248);
+margin-top: 2rem;
+    box-shadow: 0 0 15px -10px rgba(0, 0, 0, 0.75);
+}
+
+.WidgetLgTitle {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.WidgetLgTable {
+    width: 100%;
+    border-spacing: 20px;
+}
+
+.WidgetLgTh {
+    text-align: left;
+}
+
+.WidgetLgUser {
+    display: flex;
+    align-items: center;
+}
+
+.WidgetLgImg {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 10px;
+}
+
+.WidgetLgDate, .WidgetLgAmount {
+    font-weight: 300;
+}
+
+.WidgetLgButton {
+    padding: 5px 7px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.WidgetLgButton.Approved {
+    color: #3bb077;
+    background-color: #e5faf2;
+}
+
+.WidgetLgButton.Declined {
+    color: #d95087;
+    background-color: #fff0f1;
+}
+
+.WidgetLgButton.Pending {
+    color: #2a7ade;
+    background-color: #ebf1fe;
+}
+/* ================= Responsive ================= */
+@media (max-width: 1024px) {
+    .WidgetLg {
+        padding: 15px;
+    }
+
+    .WidgetLgTitle {
+        font-size: 20px;
+    }
+
+    .WidgetLgTable {
+        border-spacing: 15px;
+    }
+
+    .WidgetLgImg {
+        width: 35px;
+        height: 35px;
+        margin: 8px;
+    }
+
+    .WidgetLgButton {
+        padding: 4px 6px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .WidgetLg {
+        padding: 10px;
+        flex: 1 1 100%;
+        overflow-x: auto;
+    }
+
+    .WidgetLgTitle {
+        font-size: 18px;
+    }
+
+    .WidgetLgTable {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .WidgetLgUser {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .WidgetLgImg {
+        width: 30px;
+        height: 30px;
+        margin: 5px 0;
+    }
+
+    .WidgetLgButton {
+        padding: 3px 5px;
+        font-size: 0.75rem;
+    }
+
+    .WidgetLgDate, .WidgetLgAmount {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .WidgetLgTable {
+        min-width: 400px;
+    }
+
+    .WidgetLgImg {
+        width: 25px;
+        height: 25px;
+        margin: 3px 0;
+    }
+
+    .WidgetLgButton {
+        padding: 2px 4px;
+        font-size: 0.7rem;
+    }
+
+    .WidgetLgTitle {
+        font-size: 16px;
+    }
+}

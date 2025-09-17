@@ -1,0 +1,79 @@
+.sidebar{
+    flex: 1;
+    background-color: rgb(243, 243, 255);
+    position: fixed;
+
+  top: 0;
+  left: 0;
+  height: 100%;
+  background-color: #333;
+  overflow-y: auto;
+  transition: transform 0.3s ease; /* انیمیشن نرم */
+  z-index: 1000;
+}
+
+
+/* وقتی Sidebar مخفی است */
+.sidebar.Hide {
+  transform: translateX(-100%);  /* کاملاً خارج از صفحه سمت چپ */
+}
+
+/* وقتی Sidebar نمایش داده می‌شود */
+.sidebar.Show {
+  transform: translateX(0);      /* در موقعیت اصلی */
+}
+.Xmark{
+    color: white;
+    padding: 5px 0px;
+    position: relative;
+
+    margin-left: 95%;
+    top: -15px;
+}
+@media screen and (min-width:982px) {
+    .sidebar{
+        transform: translateX(0);
+    }
+    .Xmark{
+        display: none;
+    }
+    
+}
+
+
+
+.sidebarWrapper{
+    padding: 20px;
+    color: #555;
+}
+.sidebarMenu{
+    margin-bottom: 10px;
+}
+.sidebarTitle{
+    font-size: 13px;
+    color: rgb(187, 186, 186);
+
+}
+.sidebarList{
+    list-style: none;
+    padding: 5px;
+  color: white;
+
+}
+.sidebarListItem{
+    padding: 5px;
+    margin-top: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+}
+.sidebarListItem.active,.sidebarListItem:hover{
+    background-color: rgb(79, 79, 82);
+
+}
+.sidebarIcon{
+    margin-right: 50px;
+    font-size: 20px;
+    
+}
